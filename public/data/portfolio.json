@@ -1,0 +1,91 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Моушн дизайн в after effects",
+      "slug": "after-effects",
+      "category": "motion",
+      "year": "2026",
+      "description": "Визуальная система для нового поколения цифровых продуктов. Чёткая типографика, гибкая сетка и яркий характер.",
+      "tags": [
+        "Identity",
+        "Art direction",
+        "Typography"
+      ],
+      "coverImage": null,
+      "videoUrl": "uploads/37227e49-969d-4411-847e-54005d5792f2.mp4",
+      "featured": true,
+      "createdAt": "2026-11-28 06:07:35",
+      "updatedAt": "2026-11-28 09:54:04"
+    },
+    {
+      "id": 7,
+      "title": "визитная карточка",
+      "slug": "project",
+      "category": "DIGITAL / UI",
+      "year": "2026",
+      "description": "визитная карта",
+      "tags": [],
+      "coverImage": "uploads/16e73e0e-6b9c-40ee-85af-f913c40ecd90.png",
+      "videoUrl": null,
+      "featured": false,
+      "createdAt": "2026-12-02 02:42:09",
+      "updatedAt": "2026-12-02 02:42:09"
+    },
+    {
+      "id": 6,
+      "title": "edits",
+      "slug": "edits",
+      "category": "VIDEO EDITING",
+      "year": "2026",
+      "description": "дворец савако",
+      "tags": [],
+      "coverImage": null,
+      "videoUrl": "uploads/e72c11cf-c00c-416e-b3a9-f1fcebec12bc.mp4",
+      "featured": false,
+      "createdAt": "2026-12-01 18:19:29",
+      "updatedAt": "2026-12-01 18:26:49"
+    },
+    {
+      "id": 4,
+      "title": "Yandex GO",
+      "slug": "yandex-go",
+      "category": "PACKAGING",
+      "year": "2024",
+      "description": "Моушн анимация на Yandex Go",
+      "tags": [
+        "Motion"
+      ],
+      "coverImage": null,
+      "videoUrl": "uploads/36379c76-371c-44b5-8e36-42010a701f1f.mp4",
+      "featured": false,
+      "createdAt": "2026-11-28 06:07:35",
+      "updatedAt": "2026-11-28 09:59:24"
+    }
+  ],
+  "settings": {
+    "about": {
+      "role": "GRAPHIC DESIGNER · VIDEO EDITOR · MOTION DESIGNER",
+      "headline": "Создаю визуальные истории и цифровые впечатления.",
+      "description": "Мне интересны графический дизайн, видеомонтаж, анимация и визуальные эксперименты. Здесь собраны проекты, в которых я развиваю идеи через форму, типографику, цвет и движение.",
+      "location": "Кыргызстан"
+    },
+    "contacts": {
+      "email": "askatibraimov135@gmail.com",
+      "phone": "",
+      "telegram": "https://t.me/askat998",
+      "instagram": "https://www.instagram.com/ibraimov.2008?jplx=dmhoOXY2YTdtNzYz",
+      "behance": "",
+      "website": "https://tiktok.com/@nine.aex9",
+      "address": "",
+      "note": "Открыт к интересным проектам и сотрудничеству."
+    },
+    "tools": [
+      "Adobe After Effects",
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Figma",
+      "Canva"
+    ]
+  }
+}
